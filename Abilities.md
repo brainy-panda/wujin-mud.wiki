@@ -56,3 +56,33 @@ Magical spell abilities tend to require many non-ability-granting prerequisites,
 Conversely, characters focused on "Brute" skills gain power fast and early, but those skills tend to be less powerful compared to equivalent "Finesse" skills. For a smooth early game, players can choose to learn a few "Brute" skills early to tide them over.
 
 Intelligence is more-frequently useful for reducing the cost of learning abilities. Most skills are affected at least partially by it. On the other hand, intelligence grants little other benefit, aside from improving spell power.
+
+## Active, Passive, Debuff, and Buff abilities
+
+### Active
+
+These are straightforward: you do them, they instantly happen and take effect.
+
+Some Active abilities apply debuffs.
+
+Some Active abilities can improve your positioning.
+
+Some Active abilities "use up" your positioning to do a more powerful attack than normal.
+
+### Passive
+
+These abilities are rare, and you can only have one up to Level 9, two from 10 to 14, three from 15 to 20, four from 21 to 24, and five at 25.
+
+You pick passive abilities using your practice points just like normal skills, but you can only learn 5 in your character's lifetime.
+
+They are always in effect, which is what makes them so powerful and worthy of being restricted like this.
+
+### Buff
+
+You can toggle buff abilities on. They drain mp or stamina, and cost mp or stamina up-front. If mp or stamina drop too low, all relevant buffs will fall.
+
+You cannot have more than 5 buffs active at any time.
+
+### Debuff
+
+You can apply debuffs. Some debuffs, such as bleeding or burning, can stack with one another to increase in intensity. Some are binary: e.g. damaging someone's equilibrium means they cannot use mental abilities, and once it recovers, they can. Some are quantified, but cannot stack, e.g. a "weak" debuff.

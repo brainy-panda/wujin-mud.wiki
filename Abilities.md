@@ -71,7 +71,7 @@ Some Active abilities "use up" your positioning to do a more powerful attack tha
 
 ### Passive
 
-These abilities are rare, and you can only have one up to Level 9, two from 10 to 14, three from 15 to 20, four from 21 to 24, and five at 25.
+These abilities are rare, and you can only have one up to Level 9, two from 10 to 14, three from 15 to 19, four from 20 to 24, and five at 25.
 
 You pick passive abilities using your practice points just like normal skills, but you can only learn 5 in your character's lifetime.
 

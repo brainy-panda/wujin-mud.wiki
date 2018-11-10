@@ -83,6 +83,12 @@ Heavy armour is (much) more expensive.
 
 Generally, heavy is good, if you have enough strength to wear it without encumbrance and enough money to upkeep its usage.
 
+### Mount
+
+In this world, you do not ride mounts (they do not put up with being ridden). Humans in this world are not like normal humans: they can run for long distances without tiring at 10 metres per second. The mount is for carrying loot. The better your mount, the more loot you can carry before you need to get into a fort or city to sell it.
+
+As a side note: humans are also super-strong, immune to almost all forms of intoxication, and regenerate rapidly even from grievous wounds. By the way, this explains why ranged weapons are not favoured: sticking arrows one by one into an enemy isn't such a good idea when your enemy shrugs off arrows and continues running at you. The way to fight is usually to butcher them at close range, or burn, electrify, and freeze them.
+
 ## Loot
 
 Felling monsters yields loot. Your loot inventory is limited. If full, you will automatically expel least-valuable loot and replace with most-valuable loot. When you return to a city, you can sell loot for money.

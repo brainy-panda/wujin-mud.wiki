@@ -32,7 +32,6 @@ Whenever you move, you will be shown nearby enemies that you are able to see.
 
 Cities allow you to do everything that Forts and Camps allow. You can:
 
-* Bank money. All cities' banks are interlinked into one accounting system (thanks to the System magicians). See `deposit` and `withdraw`.
 * Train powerful skills. Use `learn`.
 * Rest at a very accelerated rate. Use the usual `rest`.
 * (Late to implement) Hire "friends" to protect you. Will be implemented as `hire`.
@@ -41,6 +40,7 @@ Cities allow you to do everything that Forts and Camps allow. You can:
 
 Forts allow you to everything that Camps allow. You can:
 
+* Bank money. All cities' banks are interlinked into one accounting system (thanks to the System magicians). See `deposit` and `withdraw`.
 * Get quests. Influence increases quest rewards. See `quest list`, `quest claim`. Quest rewards are deposited into your bank account.
 * Buy equipment. Influence makes things cheaper. See `shop` and `buy`.
 * Train skills. Influence makes this cheaper. Use `learn`.

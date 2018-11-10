@@ -32,6 +32,16 @@ For armour, similar reasoning, but stuff like "coverage" and "fit" matter more:
 
 Quality 0 is always issued for free. In game mechanics, this means it never degrades, you always have it equipped, and if your superior equipment falls apart, you replace it with Quality 0 equipment. This applies to all equipment.
 
+Plate and full plate armour do not exist in quality 0 form. Plate starts from quality 1, full plate from quality 2.
+
+### Equipment durability
+
+Quality 0 never decays (since it is free, think of it like you could keep replacing it).
+
+Other quality levels will decay over time as you fight in them. For this reason and perhaps for supplies/ammo, you should not adventure indefinitely without going to civilization.
+
+A fully-decayed equipment piece drops to quality 0. Repairing is cheaper than buying a new piece.
+
 ### Weapons
 
 There are two-handed weapons, one-handed weapons, shields, and secondary (ranged) weapons.
@@ -44,7 +54,7 @@ For now, I've decided only on bows and crossbows. I cannot see how a sling would
 
 When you initiate combat from a distance, you can get multiple shots in (if using a bow) before they reach you. With a crossbow, you get only one shot. Crossbows have shorter range than bows.
 
-Magic spells do not have significant range. That's not the way magic works in this world.
+Magic spells do not have significant range, other than spells that spy on other players. That's not the way magic works in this world.
 
 #### Two-handed weapons
 

@@ -14,11 +14,14 @@
 * `score` shows hp, mp, stamina, buffs and debuffs, and other transient things.
 * `stats` shows levels, experience, max hp and other scores, strength and other attributes.
 * `abilities` shows abilities learned.
+* `i` or `items` shows your money, loot, supplies/ammo, and equipment.
 
 ### Trade
 
 * `buy greatsword5` attempts to buy a two-handed sword of quality 5. If your current equipment is worth money, it will be sold second-hand for some money.
 * `buy shield0` attempts to buy a shield of quality 0. Quality 0 items are free.
+* `buy mainhand sword2` attempts to buy a sword of quality 2 and equip to your main hand.
+* `buy offhand sword2` attempts to do the same for the off hand.
 * `sell` dumps all your loot and converts it to money.
 * `deposit 5000` deposits 5000 units of money into the bank, `withdraw 5000` does the opposite.
 * `repair` will repair all your equipment in exchange for money.

@@ -13,7 +13,7 @@ Of their combatants, there are 3 classes: champions, elites, and normal demons. 
 1. Goblins: the weakest variety. You start off fighting only these.
 2. Shadows: sneaky, fast types.
 3. Spirits: they use magic.
-4. Trolls. Armoured and powerful.
+4. Trolls: armoured and powerful.
 
 ## Geography
 

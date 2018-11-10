@@ -28,6 +28,8 @@ To help players to "bounce back" from loss, players can log out in a city, and w
 
 The longer the logged out period, the greater this boost. However, there is a cap (I am thinking of 48 hours being the maximum). It is my sneaky mechanism for encouraging regular play.
 
+You'll probably notice you can just log in every 48 hours and log out immediately to game the system. I don't think this is a problem: enjoy the boost, if you need it.
+
 ## Equipment
 
 You use money to buy better equipment than the base quality stuff. It's not permanent, since it degrades over time when you fight, but you can repair it for a fee. A skilled player can keep himself in top equipment indefinitely.

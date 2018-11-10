@@ -6,7 +6,7 @@ They are referred to as "predators". They come from underground, and they had li
 
 There are different types of predators: you will not face their non-combatant types, since they are far from the front-lines, and even in their strongholds, they will not be fighting you.
 
-Of their combatants, there are 3 classes: champions, elites, and normal demons. Players start to fight normal predators from level 10 onwards, elites from level 20 onwards, and champions are best fought at level 25, and probably with friends in tow...
+Of their combatants, there are 3 classes: champions, elites, and normal predators. Players start to fight normal predators from level 10 onwards, elites from level 20 onwards, and champions are best fought at level 25, and probably with friends in tow...
 
 ### Their minions
 

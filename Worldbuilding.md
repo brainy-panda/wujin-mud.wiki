@@ -2,7 +2,7 @@
 
 ### The bad guys
 
-They are referred to as "predators". They come from underground, and they had lived in mountains, caves, jungles, and other difficult terrain. They are humanoid and similar to humans in size, strength, and intelligence. They are of a different species and cannot interbreed with humans. Their appearance is not important in a text-based game.
+They are referred to as "predators". They come from underground, and they live in mountains, caves, jungles, and other difficult terrain. Now they are swarming over human-controlled territory. They are humanoid and similar to humans in size, strength, and intelligence. They are of a different species and cannot interbreed with humans. Their appearance is not important in a text-based game.
 
 There are different types of predators: you will not face their non-combatant types, since they are far from the front-lines, and even in their strongholds, they will not be fighting you.
 
@@ -79,7 +79,7 @@ There is an extremely grand capital somewhere in the middle, in between the two 
 
 ## Other parts of the world
 
-For simplicity's sake, I use a vaguely similar geography as the actual world. This game is set vaguely in what is today known as East Asia. The capital is vaguely where Xian (the city) is. The predators are attacking from where Tibet, Nepal, Bhutan are, i.e. the mountain ranges near the Himalayans, and also from the jungled areas where Vietnam, Laos, Cambodia are.
+For simplicity's sake, I use a vaguely similar geography as the actual world. This game is set vaguely in what is today known as East Asia. The capital is vaguely where Xian (the city) is. The predators are attacking from where Tibet, Yunnan, Nepal, Bhutan are, i.e. the mountain ranges near the Himalayans, and also from the jungled areas where Vietnam, Laos, Cambodia are.
 
 The other parts of the world are largely overrun by predators, with some areas holding out. Cold northern areas hold out better than the temperate and tropical areas, since predators appear to prefer to live in warmer places. However, colder areas do not grow as much food, so this realm is a sort of "last stand" for humanity, before humanity must retreat to very cold regions to survive.
 

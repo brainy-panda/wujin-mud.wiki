@@ -65,7 +65,7 @@ Examples:
 
 Magicians are not viewed with hatred. They serve important roles in society. For example, banks can synchronize their accounts across cities with their help.
 
-Anyone can train in magic. It is not the case that only those "born" with the power can exercise it. Anyone can. However, it is such a difficult craft that few people choose to do it: somewhat like how few people are mechanical engineers, even though anyone can theoretically learn to be one.
+Anyone can train in magic. It is not the case that only those "born" with the power can exercise it. However, it is such a difficult craft that few people choose to do it: somewhat like how few people are mechanical engineers, even though anyone can theoretically learn to be one.
 
 Because of telepathy, magicians can be trained at remote locations, not only in some central "magic school". However, many of them choose to congregate in the capital city to exchange knowledge and pleasantries.
 

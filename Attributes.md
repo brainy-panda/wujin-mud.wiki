@@ -5,16 +5,14 @@ Attributes do not change over time.
 ### Strength
 
 1. Improve carry weight.
-2. Improve physical attack damage.
-3. Improve physical deflection (half contribution along with Dex).
-4. Improve accuracy (one-third contribution along with Dex, Per).
+2. Improve weapon attack damage except for crossbows.
+3. Improve weapon and shield deflection (half contribution along with Dex).
 
 ### Dexterity
 
 1. Improve learning rate of physical abilities.
 2. Improve resistance to some abilities ("avoidance": some abilities cannot be deflected but can be avoided) (half contribution along with Per).
-3. Improve physical deflection.
-4. Improve accuracy.
+3. Improve weapon and shield deflection.
 
 ### Constitution
 

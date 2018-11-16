@@ -77,11 +77,13 @@ You pick passive abilities using your practice points just like normal skills, b
 
 They are always in effect, which is what makes them so powerful and worthy of being restricted like this.
 
+(If it turns out that intelligence is an under-powered stat, I may re-balance the game by giving high-intelligence characters more "slots" for passive abilities.)
+
 ### Buff
 
 You can toggle buff abilities on. They drain mp or stamina, and cost mp or stamina up-front. If mp or stamina drop too low, all relevant buffs will fall.
 
-You cannot have more than 5 buffs active at any time.
+You cannot have more than 5 buffs active at any time. (It seems to me stacking too many buffs could be OP, especially for characters who build high wil/con: will re-balance if necessary.)
 
 ### Debuff
 

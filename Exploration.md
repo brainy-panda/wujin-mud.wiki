@@ -43,6 +43,7 @@ Forts allow you to everything that Camps allow. You can:
 * Bank money. All cities' banks are interlinked into one accounting system (thanks to the System magicians). See `deposit` and `withdraw`.
 * Get quests. Influence increases quest rewards. See `quest list`, `quest claim`. Quest rewards are deposited into your bank account.
 * Buy equipment. Influence makes things cheaper. See `shop` and `buy`.
+* Adjust equipment options. See `weaponstyle` and `implements`.
 * Train skills. Influence makes this cheaper. Use `learn`.
 * Sell loot. Your Influence skill grants you more money per loot. See `sell`.
 
@@ -78,7 +79,7 @@ Each Zone has fixed spawn locations for its Monsters.
 
 To conquer a zone, you must exceed its level ceiling, and you must be in the area when the last monster in that zone falls (i.e. in a single-player setting, you've killed them all).
 
-Once marked as a conquerer of a zone, you can now "fast travel" through that zone, skipping over it, and no monsters will initiate attacks on you in that zone.
+Once marked as a conqueror of a zone, you can now "fast travel" through that zone, skipping over it, and no monsters will initiate attacks on you in that zone.
 
 Note: roads and civilized places do not need to be conquered for fast travel purposes.
 
